@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title> Speech </title>
+</head>
+<body>
+    <div class="container"> 
+        <textarea name="SpeechInput" id="SpeechInput" rows="4" cols="50 "></textarea>
+        <div class="controls row">
+            <div class="d-flex gap-2 align-items-center">
+                <select id="voiceSelect" class="form-select form-select-sm"></select>
+                <button class="btn btn-sm btn-outline-secondary"
+                onclick="loadVoices()"> Refresh Voices </button>
+            </div>
+        </div>
+
+        <div class="controls-button">
+            <div class="d-flex gap-2 align-items-center">
+                <button class="btn btn-warning btn-sm"
+                    onclick="speak()"> 🔊 Read </button>
+
+                <button class="btn btn-info btn-sm"
+                    onclick="pauseSpeech()"> ⏸️ </button>
+
+                <button class="btn btn-success btn-sm"
+                    onclick="resumeSpeech()"> ▶️ </button>
+
+                <button class="btn btn-danger btn-sm"
+                    onclick="stopSpeech()"> ⏹️ </button>
+
+            </div>
+        </div>
+    </div>
+    <script src="speech.js"></script>
+</body>
+</html>
